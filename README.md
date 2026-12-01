@@ -6,6 +6,14 @@ ikitaku2: formal reasoning over scientific data as an algebraic path problem on 
 
 See **[SPEC.md](SPEC.md)** for the full architecture spec: the core model, edge types (plain / gated / sealed vault-cell / opaque-call), Taylor-mode jets, the confidence channel, concept-as-jet representation, the attention + ikitaku2 split, grounding theory (established vs. our novel burden), prior art, and open design questions.
 
+See **[AUTOPSY.md](AUTOPSY.md)** for the diagnostic of the prior reasoner and the mathematical frame that replaces it.
+
+## Notes and agent instructions
+
+- **[notes/PAPERS.md](notes/PAPERS.md)** — useful papers (Platonic Representation Hypothesis, Plato’s Key, string diagrams/operads, ISA-NET alternative primitives, etc.).
+- **[notes/DIAGRAMMATIC_MECHANISM.md](notes/DIAGRAMMATIC_MECHANISM.md)** — diagrammatic language (edges = data-carrying wires, corners = active operations, path-dependent evaluation) and related conversational residue.
+- **[agents.readme.md](agents.readme.md)** — instructions for agents: read the notes first, and update them (and the changelog) whenever design material changes.
+
 ## Related
 
 - [sera5m/ikitaku](https://github.com/sera5m/ikitaku) — the original C++ reasoner (depends on toplethos-lang)
