@@ -1,0 +1,3 @@
+[submodule "toplethos-lang"]
+	path = toplethos-lang
+	url = https://github.com/sera5m/toplethos-lang.git

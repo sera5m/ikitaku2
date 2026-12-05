@@ -14,8 +14,23 @@ See **[AUTOPSY.md](AUTOPSY.md)** for the diagnostic of the prior reasoner and th
 - **[notes/DIAGRAMMATIC_MECHANISM.md](notes/DIAGRAMMATIC_MECHANISM.md)** — diagrammatic language (edges = data-carrying wires, corners = active operations, path-dependent evaluation) and related conversational residue.
 - **[agents.readme.md](agents.readme.md)** — instructions for agents: read the notes first, and update them (and the changelog) whenever design material changes.
 
+## Dependencies
+
+ikitaku2 requires [toplethos](https://github.com/sera5m/toplethos-lang), its language. The language repo is included as the `toplethos-lang` submodule.
+
+```bash
+git clone --recurse-submodules https://github.com/sera5m/ikitaku2
+```
+
+For an existing clone:
+
+```bash
+git submodule update --init
+```
+
 ## Related
 
+- [sera5m/toplethos-lang](https://github.com/sera5m/toplethos-lang) — toplethos, the language ikitaku2 requires
 - [sera5m/ikitaku](https://github.com/sera5m/ikitaku) — the original C++ reasoner (depends on toplethos-lang)
 - [sera5m/ikitaku-engine](https://github.com/sera5m/ikitaku-engine) — formal reasoner, LLM-invocable under a narrow contract
 - [sera5m/ikitaku-galaxy](https://github.com/sera5m/ikitaku-galaxy) — force-graph viewer for concept hierarchies

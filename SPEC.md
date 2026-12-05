@@ -14,7 +14,7 @@ Canonical working copy (editable Page): https://cursor.com/canvas/store-b3942873
 - [Representing ideas](#representing-ideas)
 - [Attention + ikitaku2: two halves](#attention--ikitaku2-two-halves)
 - [Why it wasn't done before](#why-it-wasnt-done-before)
-- [topelethos primitives to build](#topelethos-primitives-to-build)
+- [toplethos primitives to build](#toplethos-primitives-to-build)
 - [Training ikitaku](#training-ikitaku)
 - [Grounding theory](#grounding-theory)
 - [Prior art and the gap](#prior-art-and-the-gap)
@@ -181,7 +181,7 @@ Path-dependence, not refutation. Nothing here shows the approach is wrong; it wa
 
 What has changed in 2026: pure scaling is hitting walls in interpretability, hallucination, causal reasoning, and cost. Those are exactly where explicit structure plus calibrated confidence has an opening. The bet is that the pendulum swings back toward structure; it is a bet, not a result.
 
-## topelethos primitives to build
+## toplethos primitives to build
 
 The language rework should abstract the traversal away so the user writes the science, not the bookkeeping. The missing primitives:
 
@@ -191,7 +191,7 @@ The language rework should abstract the traversal away so the user writes the sc
 4. **Built-in traversal functions** — Library functions that hide the graph walk and composition, so a user composes data operations and gets derivatives and confidence out.
 5. **Sealed-cell interface declaration** — A way to declare a sealed cell's published interface: the transform it represents and its local derivative pattern, while the contents stay hidden.
 
-Illustrative sketch of the declaration idea. This is **not** topelethos syntax, only the shape of the contract:
+Illustrative sketch of the declaration idea. This is **not** toplethos syntax, only the shape of the contract:
 
 ```
 sealed sine_table
