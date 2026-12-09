@@ -29,5 +29,6 @@ Do not silently let chat-derived insights remain only in conversation history. C
 ## Changelog
 
 - 2026-12-01: Initial agents.readme. Added notes/PAPERS.md (Platonic Representation Hypothesis, Plato’s Key, string diagrams/operads, ISA-NET, FP64 emulation paper, Tom7 GradIEEEnt) and notes/DIAGRAMMATIC_MECHANISM.md (edges/wires = data, corners = active operations, path-dependent evaluation, vocabulary-as-diagrams, dimensionality itch, reverse-engineering residue).
+- 2026-12-09: Added subthreshold / half-formed activity section to notes/DIAGRAMMATIC_MECHANISM.md (subconscious contribution to associations, sleep-on-it, probabilistic firing, link to Plato’s Key dark memories).
 
-Last updated: 2026-12-01
+Last updated: 2026-12-09

@@ -38,6 +38,37 @@ The old “flow up/down” language was vague and overloaded; the edges/corners 
 
 The structure is built from the usable residue of human abstract thought (what mindful humans can introspect and formalize). Math and tests can check out against that residue while remaining only loosely constrained by the actual substrate. Neuroanatomy supplies developmental, metabolic, and historical constraints; some are load-bearing for the abstract operations, others are clutter. Hybrid is the expected outcome: keep the diagrammatic engine, add selected circuit-level pieces where they fix concrete failures (memory, mode switch, inhibition, eligibility, etc.). The system will stay “weird” relative to biological brains; the question is which missing pieces are required for the target behaviors.
 
+## Subthreshold / half-formed activity (2026-12-09)
+
+**OBSERVATIONS**
+
+A large fraction of activity never becomes a reportable thought. Candidate patterns either:
+- stay below the threshold that would let them win biased competition for the workspace,
+- remain weakly affiliated with the current task set / salience tags / working-memory slots, so they never receive the gain boost that pulls them into the frontoparietal loop, or
+- form, get partially elaborated, then decay before an eligibility window or mode switch binds them to something recallable.
+
+In diagrammatic terms these are edges or sub-diagrams whose confidence (or salience × eligibility) stays too low to influence the active path set. They can still leave traces (eligibility updates, residual activation, weak affinity changes) without becoming part of the consciously available state.
+
+Subthreshold activity is not inert. It can:
+- create or strengthen weak associations below the conscious layer,
+- clean up or prune other connections,
+- produce new partial diagrams that the conscious layer can later recruit when salience or a new context raises their gain.
+
+This is the substrate of “sleep on it”: offline (or low-salience) processing continues to rewire and consolidate, so that a previously inaccessible combination becomes available after rest or after a shift in context. Probabilistic / noisy firing supplies a natural mechanism for occasional subthreshold crossings that leave lasting eligibility or affinity changes without ever entering the reportable workspace.
+
+**Link to Plato’s Key dark memories**
+
+In Plato’s Key (Hazy Research, 2025), a rotated donor hidden state recovers ~18 % of the recipient’s “dark memories” — facts the model stores in its weights but fails to recall under normal prompting. The interpretation offered is that recall can fail because of an ineffective representation rather than missing knowledge. Dark memories are the functional analogue of the half-formed / subthreshold residue: the information is present in the weights (or in weak edges) but not in a form that the current query path can reach. A change in representation (rotation, gain boost, new context, offline consolidation) can make the same stored content accessible.
+
+**GOAL**: support a persistent subthreshold / low-confidence layer that can form and modify weak diagrams without entering the active workspace, and that can later be recruited when confidence or salience rises.
+
+**WHERE IT IS NOW**: not implemented. Current notes treat confidence as a channel on edges that participate in path aggregation; there is no explicit offline / subthreshold update process or dark-memory retrieval path.
+
+**CHECKLIST**:
+- decide whether subthreshold updates are ordinary low-confidence edges with eligibility, or a separate update mode,
+- define the condition that promotes a subthreshold diagram into the active set,
+- test whether a representation transform (analogous to the Plato’s Key rotation) can recover previously inaccessible content.
+
 ## Status terms (for notes that do not yet fit the code)
 
 - **GOAL**: the intended behavior or mathematical property.
@@ -45,4 +76,4 @@ The structure is built from the usable residue of human abstract thought (what m
 - **CHECKLIST**: concrete next cuts.
 - **OBSERVATIONS**: empirical or conversational findings that have not yet been turned into code.
 
-Last updated: 2026-12-01
+Last updated: 2026-12-09
