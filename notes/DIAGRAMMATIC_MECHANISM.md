@@ -69,6 +69,31 @@ In Plato’s Key (Hazy Research, 2025), a rotated donor hidden state recovers ~1
 - define the condition that promotes a subthreshold diagram into the active set,
 - test whether a representation transform (analogous to the Plato’s Key rotation) can recover previously inaccessible content.
 
+## Stealable cognitive effects (2026-12-09)
+
+Human cognitive biases and effects that translate directly into the existing diagrammatic + multi-channel residual + mode-dependent gain machinery. None require new homunculi; all can be expressed with confidence, eligibility, residual, and gain.
+
+**OBSERVATIONS / operational translations**
+
+- **Incubation / sleep-on-it**. Low-gain or offline traversal continues to form and prune weak edges. A later context or residual spike raises their confidence enough for recruitment. Steal as an explicit low-salience update mode that runs when the active workspace is quiet or asleep. (Overlaps the subthreshold section.)
+- **Einstellung / functional fixedness**. A previously successful path keeps high eligibility or residual gain, so novel corners that would solve the current residual are not explored. Steal as a temporary gain bias that decays unless refreshed, or as an eligibility trace that must be overcome by a larger residual.
+- **Priming and spreading activation**. A recently used edge or node lowers the threshold (or raises the baseline confidence) of nearby edges for a short window. Steal as a transient multiplicative boost on confidence or eligibility that decays with time or with competing activity.
+- **Cognitive dissonance**. Two high-confidence edges (or two active channels) imply incompatible conditions. Residual stays high until one is down-weighted, the other is revised, or a new mediating corner is introduced. Steal as an explicit conflict residual that the solver must reduce, rather than letting both channels remain equally active.
+- **Sunk-cost / commitment bias**. An edge that has already been traversed (or a goal that has already consumed eligibility) keeps receiving gain even when a cheaper path now exists. Steal as a one-way eligibility or as a gain term that is sticky until an external modulator resets it.
+- **Availability / recency**. The path that was most recently successful, or that has the highest recent residual drop, is preferentially re-selected. Steal as a short-term eligibility or as a decaying gain memory on edges.
+- **Confirmation bias**. Once a high-confidence path is active, edges that would contradict it receive lower gain or are gated. Steal as a mode-dependent filter: the active task set raises the threshold for edges that increase residual on the current hypothesis.
+- **Tip-of-the-tongue / blocking**. A partial diagram is active (some edges high-confidence, others not), so the missing corner cannot be reached and competing completions are inhibited. Steal as a partial path that holds working-memory slots and suppresses near-miss alternatives until the missing edge is supplied or the partial is abandoned.
+- **Insight / restructuring**. A sudden jump to a different set of corners that zeros residual where incremental search failed. Steal as the discovery of a new composition (or a meta-operator) that was below threshold until a subthreshold accumulation or a context change made it eligible.
+
+**GOAL**: encode a small set of these effects as concrete gain / eligibility / residual rules so that the solver exhibits the same useful biases and recovery mechanisms humans do, without hand-coded special cases.
+
+**WHERE IT IS NOW**: not implemented. The machinery (confidence, eligibility, multi-channel residual, mode gain, subthreshold layer) is sketched; the specific rules that would produce the effects above are not yet written down as operators or update equations.
+
+**CHECKLIST**:
+- pick 2–3 highest-value effects (e.g. incubation, confirmation bias, insight) and write the exact gain/eligibility/residual update that implements them,
+- ensure they compose with the existing path-aggregation and mode-switch rules rather than overriding them,
+- define a simple test (synthetic residual landscape) that shows the effect appears and can be modulated.
+
 ## Status terms (for notes that do not yet fit the code)
 
 - **GOAL**: the intended behavior or mathematical property.
